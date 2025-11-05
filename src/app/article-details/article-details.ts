@@ -1,11 +1,12 @@
 import { Component,OnInit } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, RouterLink } from '@angular/router';
 import { SearchService } from '../search-service/searchservice';
 import { CommonModule } from '@angular/common';
+import { RouterModule } from '@angular/router';
 
 @Component({
   selector: 'app-article-details',
-  imports: [CommonModule],
+  imports: [CommonModule, RouterLink, RouterLink],
   templateUrl: './article-details.html',
   styleUrl: './article-details.css',
 })

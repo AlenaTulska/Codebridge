@@ -1,11 +1,14 @@
+
 @if (article) {
-  <div>
+  <div class="article-container">
+  <img class="article-image" [src]="article.image_url" alt="{{ article.title }}">
+  
+  <div class="article-content">
     <h2>{{ article.title }}</h2>
-    <div 
-      class="card-image" 
-      [style.background-image]="'url(' + article.image_url + ')'">
-    </div>
     <p>{{ article.summary }}</p>
-    <a [href]="article.url" target="_blank">Перейти до оригіналу</a>
+    <a [href]="article.url" target="_blank">Go to the original article</a>
+    <a [routerLink]="['/']">← Back to homepage</a>
   </div>
+
+</div>
 }

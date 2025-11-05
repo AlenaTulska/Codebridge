@@ -1,0 +1,9 @@
+<div class="wrapper">
+<app-search-bar (search)="onTerm($event)"></app-search-bar>
+@if(searchPerformed()){
+<div  class="search-info">
+{{ foundCount() }} articles found
+</div>
+}
+<app-article [articles]="pages()" [searchTerm]="searchTerm()"></app-article>
+</div>

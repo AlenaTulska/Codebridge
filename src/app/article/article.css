@@ -3,6 +3,10 @@
     margin: 0;
     padding: 0;
 }
+.wrapper {
+    max-width: 1290px;
+    margin: 0 auto;
+}
 .cards-container {
     margin-top: 40px;
     display: flex;
@@ -35,4 +39,10 @@
 .article-summary {
     height: 100px;
     overflow: hidden;
+}
+
+a {
+    color: black;
+    font-size: large;
+    font-weight: bold;
 }

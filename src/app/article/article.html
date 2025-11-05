@@ -1,4 +1,4 @@
-
+<div class="wrapper">
 <div class="cards-container">
   @for (article of filteredArticles(); track article.id) {
     <div class="card">
@@ -10,8 +10,9 @@
           {{ article.published_at | date: 'mediumDate' }}
         </small>
         <p class="article-summary">{{ article.summary }}</p>
-        <a [routerLink]="['/article', article.id]" class="read-more">Read more</a>
+        <a [routerLink]="['/article', article.id]" class="read-more">Read more &#x1F816;</a>
        </div>
   }
+</div>
 </div>
 

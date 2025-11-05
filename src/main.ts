@@ -1,12 +1,18 @@
 import { bootstrapApplication } from '@angular/platform-browser';
+import { AppComponent } from './app/app';
 import { appConfig } from './app/app.config';
-import { App } from './app/app';
 import { provideHttpClient } from '@angular/common/http';
+import { Homepage } from './app/homepage/homepage';
+import { importProvidersFrom } from '@angular/core';
+import { RouterModule } from '@angular/router';
+import { ArticleDetails } from './app/article-details/article-details';
 
-bootstrapApplication(App, {
-  ...appConfig,
+bootstrapApplication(AppComponent, {
   providers: [
-    ...(appConfig.providers || []),
-    provideHttpClient()
+    provideHttpClient(),
+    importProvidersFrom(RouterModule.forRoot([
+      { path: '', component: Homepage },
+      { path: 'article/:id', component: ArticleDetails }
+    ]))
   ]
-}).catch(err => console.error(err));
+});
