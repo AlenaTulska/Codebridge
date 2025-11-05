@@ -1,0 +1,32 @@
+input {
+    padding: 10px 10px 10px 35px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    max-width: 600px;
+    line-height: 150%;
+    color: #575757;
+    border: 1px solid #eaeaea;
+    border-radius: 5px;
+    box-shadow: 0 8px 24px 0 rgba(0, 0, 0, 0.05);
+    background: #fff;
+}
+
+
+.form {
+  position: relative;
+  width: 100%;
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  color: #888;
+  pointer-events: none;
+}
+
+
+
+

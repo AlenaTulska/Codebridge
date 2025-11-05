@@ -1,0 +1,17 @@
+
+<div class="cards-container">
+  @for (article of filteredArticles(); track article.id) {
+    <div class="card">
+      <div [style.background-image]="'url(' + article.image_url + ')'" class="card-image">
+      </div>     
+        <h3 class="article-title">{{ article.title }}</h3>
+          <small>
+          Source: {{ article.news_site }} |
+          {{ article.published_at | date: 'mediumDate' }}
+        </small>
+        <p class="article-summary">{{ article.summary }}</p>
+        <a [routerLink]="['/article', article.id]" class="read-more">Read more</a>
+       </div>
+  }
+</div>
+

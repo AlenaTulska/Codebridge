@@ -1,0 +1,11 @@
+@if (article) {
+  <div>
+    <h2>{{ article.title }}</h2>
+    <div 
+      class="card-image" 
+      [style.background-image]="'url(' + article.image_url + ')'">
+    </div>
+    <p>{{ article.summary }}</p>
+    <a [href]="article.url" target="_blank">Перейти до оригіналу</a>
+  </div>
+}

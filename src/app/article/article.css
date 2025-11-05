@@ -1,0 +1,38 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.cards-container {
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.card {
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 20px;
+}
+.card-image { 
+    background-position: top;
+    background-size: cover;   
+    height: 217px;    
+    display: flex;
+    overflow-y: hidden;
+    justify-content: center;
+}
+
+.article-title {
+    font-size: 24px;
+    max-width: 350px;
+    min-height: 120px;
+}
+
+.article-summary {
+    height: 100px;
+    overflow: hidden;
+}
